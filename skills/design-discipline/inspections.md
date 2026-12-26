@@ -276,6 +276,11 @@ this Inspection gets misused. A line comparing against a declaration entry marke
   0. motion.md's frequency gate decides what counts as rare
 - Text set with a glow as its style — light spreading outward from the glyphs, however it is
   drawn: 0. A glow that plays once as a beat on a change of state is the count above
+- Status labels — words, with or without a badge or a dot, saying what condition something is in —
+  that can only ever read one way where they stand: 0. Take them from the string inventory of
+  rules/copy.md and read what sets each one: the values the product's data allows, where only sample
+  data stands behind it. One absent until its condition arises, or differing by item or by reader,
+  can change and is not counted
 - Icons in chrome rendered from outside the declared symbol set: 0
 - Emoji in chrome: 0, and emoji in content: 0 unless the declaration states a playful or
   chat-native voice. Search the sources for every character carrying the Unicode
@@ -326,8 +331,9 @@ Each line is answered in words, and the answer is written down beside the count.
   where it says the default goes, and the reason written there; a symbol the product gets from
   the brand's own material, as rules/tokens.md names that material, is such a reason. If neither,
   the element goes on the repair list `inspect` returns (SKILL.md). Numbered sets have their own
-  check below; a label set apart by a second family is the family-switch count above; artwork
-  answers to rules/assets.md; an element on an empty state is counted in rules/states.md.
+  check below; a label set apart by a second family is the family-switch count above; a status label
+  that never changes is the status-label count above; artwork answers to rules/assets.md; an element
+  on an empty state is counted in rules/states.md.
 - Each numbered set. State the ordering principle in one phrase. If it cannot be stated, the
   numbered set goes on the repair list.
 - Palette and material. For each of the two, name what settled it and where that is written down.
@@ -538,6 +544,12 @@ counts were not taken; an untaken count is not a pass.
   has to stay possible, which destination this is: 0.
 - Steps that stack history where back re-enters a state the product has already left: 0.
 - Sheets carrying more than one step: 0.
+- Modals, sheets, and full screens holding only what could be done in place — one setting, a rename,
+  a few more lines about an item: 0. One that holds steps, a task the place has no room for, content
+  that wants the whole display, a choice to settle before anything else, or a mechanism the system
+  provides is not counted.
+- Modals and sheets opened above another that is still open, counting neither one confirmation nor a
+  mechanism the system provides, and confirmations opened above a confirmation: 0.
 - Tasks of the same shape presented in different containers: 0.
 - One-way doors where back lands anywhere other than out of the flow, or the screen that started
   it with the work completed: 0.
@@ -714,7 +726,10 @@ text are counted in anti-slop.md, including the exception. Run that count in the
 
 - Distinct phrasings per intent: 1.
 - Actions whose verb changes anywhere between the control and the last record of it: 0.
-- Labels naming an internal mechanism: 0.
+- Strings, labels included, that tell how the product was made or works inside — a tool, a
+  processing step, an instruction from the brief, a stored value's name — where the reader neither
+  decides nor acts by it, a credit a license requires and a string naming the job a missing fact or
+  claim would fill excepted: 0.
 - Praise adjectives in descriptive copy: 0.
 - Words — many, thousands, countless — standing in for a figure the brief or the product's data
   supplies: 0.
@@ -757,7 +772,8 @@ text are counted in anti-slop.md, including the exception. Run that count in the
 #### The checks
 
 - The inventory. Every reader-visible string in the surface is listed with its location and its
-  role: action, title, section label, claim, placeholder, status, error, empty state.
+  role: action, title, section label, claim, placeholder, status, error, empty state. One reading of
+  this list serves every count above that reads strings, and the status-label count in anti-slop.md.
 - The verb trace. Each action is followed from the control through the in-progress state, the
   confirmation, and any later record, comparing the verb at every stop.
 - The lexicon diff. The inventory is compared against the lexicon entry by entry. If a string has

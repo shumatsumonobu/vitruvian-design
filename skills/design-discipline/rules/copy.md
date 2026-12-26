@@ -8,7 +8,8 @@ skill for the writing itself. **This file does not restate it.**
 
 What it adds is the part that cannot be done by writing well one string at a time: an inventory
 that catches the same intent wearing three labels, the constraints translation puts on a layout,
-what a control's label may not do, where a line may break, and what a claim has to name.
+what a control's label may not do, where a line may break, what a claim has to name, and what about
+the product's own making a reader is not told.
 
 ## One label per intent
 
@@ -63,6 +64,21 @@ nothing the first did not — a caption restating the heading, a lead repeating 
 claim in a second language — is counted below. A second language shipped as texture rather than
 as translation is a choice: the recorded exceptions entry names it and where it goes, as
 rules/anti-slop.md asks of every exception.
+
+## The product's making stays out of its words
+
+A string tells the reader what this is, what happened to something of theirs, or what they can do
+next. A string that tells them how the product was made or how it works inside — the tools it was
+built with, the steps its server takes, what the brief or the person asked the session for, the
+name a value is stored under — answers a question nobody using the product asked. "Built with a
+static site generator", "Real data, no mocks", "Save 3 contacts as relation: known" are three. Say
+what it means for the reader, or cut the string.
+
+The same fact stays where the reader decides or acts by it: that a file never leaves their device,
+where they are choosing whether to open it; that their upload waits behind others, with what they
+can do meanwhile; how a tool for developers is built, where its readers choose it for that. Two
+strings are not counted here: a credit a license requires, and one naming the job a missing fact or
+claim would fill.
 
 ## Numbers and dates are copy
 
@@ -123,7 +139,10 @@ text are counted in anti-slop.md, including the exception. Run that count in the
 
 - Distinct phrasings per intent: 1.
 - Actions whose verb changes anywhere between the control and the last record of it: 0.
-- Labels naming an internal mechanism: 0.
+- Strings, labels included, that tell how the product was made or works inside — a tool, a
+  processing step, an instruction from the brief, a stored value's name — where the reader neither
+  decides nor acts by it, a credit a license requires and a string naming the job a missing fact or
+  claim would fill excepted: 0.
 - Praise adjectives in descriptive copy: 0.
 - Words — many, thousands, countless — standing in for a figure the brief or the product's data
   supplies: 0.
@@ -166,7 +185,8 @@ text are counted in anti-slop.md, including the exception. Run that count in the
 ### The checks
 
 - The inventory. Every reader-visible string in the surface is listed with its location and its
-  role: action, title, section label, claim, placeholder, status, error, empty state.
+  role: action, title, section label, claim, placeholder, status, error, empty state. One reading of
+  this list serves every count above that reads strings, and the status-label count in anti-slop.md.
 - The verb trace. Each action is followed from the control through the in-progress state, the
   confirmation, and any later record, comparing the verb at every stop.
 - The lexicon diff. The inventory is compared against the lexicon entry by entry. If a string has

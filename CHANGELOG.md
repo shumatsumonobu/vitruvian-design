@@ -3,6 +3,19 @@
 What a fresh copy of `skills/` gets you, newest first. Install is the same at every entry:
 copy the five directories in, replacing the ones you have.
 
+## 2026-12-26
+
+Four defects common in generated interfaces are now looked for. Text that tells your reader how
+the product was built or works inside — the tools, the server's steps, the brief, a stored value's
+name — is counted unless the reader decides or acts by it; before, only labels were. A status label
+that can only ever read one way, an "Active" badge on something that is never inactive, is counted.
+Each modal, sheet, or full screen has to give the reader something that doing the same thing in
+place would not. One modal or sheet is open at a time; a confirmation or something the system
+provides, such as a file picker, may open above it. On one test screen, one `inspect` found all
+four.
+
+On a product already inspected, the next `inspect` may list repairs it did not list before.
+
 ## 2026-11-16
 
 `inspections.md` gathers every rule file's counts and checks in one file, which `inspect` and `fix`

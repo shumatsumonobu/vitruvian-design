@@ -6,6 +6,48 @@ instead of rediscovering it. New decisions go under a new dated heading; the rul
 live in the files named, not here. `DESIGN.md`, named in sections dated before 2026-11-16, is
 `docs/design/` from then on.
 
+## 2026-12-26 — Four defects of generated interfaces the counts did not reach
+
+A project that uses this skill compared it with two published catalogs of generated-interface
+defects — pixelslop's, and a list written to be handed to agents — and named four it had not found
+here. Each was read against the rule files that would own it; all four were gaps, one of them
+partial. One `inspect`, at medium effort, on a screen planted with each and with an allowed case
+beside each, found three and missed the layer over what could be done in place. It counted none of
+the allowed cases under the four.
+
+None of the four asks a run for a pass of its own, since a run's time is what a product pays: the
+two about words are read off the string inventory, the stacked layers on the walk that presses back,
+and the covering count on the list of surfaces the navigation check already makes.
+
+**The product's making stays out of its words.** `copy.md` counted labels naming an internal
+mechanism, and only labels, with no section behind the count. A sentence about the build tool or a
+line repeating the brief passed. The count now reads every string. It asks whether the reader
+decides or acts by the fact, because the same words can be worth saying: that a file never leaves
+the device matters to someone choosing whether to open it. Lives in `rules/copy.md`.
+
+**A status label that never changes.** The decorative-element check asks what a badge carries that
+the content does not, and "Active" passes it by naming a status. What makes it empty is that no
+other status can appear there, which is read in the code or the data. The list's advice to show
+no badge for any normal state was not taken: in a list where some items are paused, "Active" tells
+them apart. Lives in `rules/anti-slop.md`.
+
+**Whether to cover the screen at all.** The container table began after that choice was made. The
+question now comes first. It was first a sentence added to the check that lists every surface; the
+`inspect` read that check and gave no answer to it, so it is now a count, which has to return a
+number. A run of the navigation Inspection alone, on the same screen, then listed the sheet, and
+neither of the two confirmations. A whole `inspect` on an untouched copy then listed all four defects
+and none of the allowed cases under them. One `fix` moved the settings into the page and removed
+the status label, and every control still worked at three sizes; it listed the text about the
+product's making and left it, past the five repairs its closing pass takes. pixelslop's threshold, more than two dialog nodes on a page, was not taken: the number of
+layers says nothing about whether any one of them was needed. Lives in `rules/navigation.md`.
+
+**One modal or sheet at a time.** Apple's Human Interface Guidelines, Modality, ask that one modal
+view can be dismissed before the next is presented, let an alert appear above one, and allow never
+more than one alert. A confirmation is therefore allowed above a modal, which Blocking back already
+needed for unsaved work. A mechanism the system provides is allowed as well, and a full screen
+counts as the screen itself; both are this skill's reading, not the guideline's words. Lives in
+`rules/navigation.md`.
+
 ## 2026-11-16 — The runs are measured at medium effort
 
 Every live-test round from Round 4 ran Opus 5.5 at xhigh, chosen once and never measured against a

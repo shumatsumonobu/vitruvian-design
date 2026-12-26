@@ -35,6 +35,8 @@ for one element at a time rather than chosen for a page.
   would carry them.
 - A border around text that is only read — a date, a number, a label — giving it a control's
   face though nothing happens when it is pressed.
+- A status label that never changes — "Active", "Verified", "Live" on a badge, beside a dot, or as
+  plain text — where the product has no other status it could show there.
 - A type scale climbing in small even steps, so that nothing on the screen is much larger than
   anything else.
 - A phone's single column set in the middle of a wide display, the width around it left empty.
@@ -164,6 +166,11 @@ this Inspection gets misused. A line comparing against a declaration entry marke
   0. motion.md's frequency gate decides what counts as rare
 - Text set with a glow as its style — light spreading outward from the glyphs, however it is
   drawn: 0. A glow that plays once as a beat on a change of state is the count above
+- Status labels — words, with or without a badge or a dot, saying what condition something is in —
+  that can only ever read one way where they stand: 0. Take them from the string inventory of
+  rules/copy.md and read what sets each one: the values the product's data allows, where only sample
+  data stands behind it. One absent until its condition arises, or differing by item or by reader,
+  can change and is not counted
 - Icons in chrome rendered from outside the declared symbol set: 0
 - Emoji in chrome: 0, and emoji in content: 0 unless the declaration states a playful or
   chat-native voice. Search the sources for every character carrying the Unicode
@@ -214,8 +221,9 @@ Each line is answered in words, and the answer is written down beside the count.
   where it says the default goes, and the reason written there; a symbol the product gets from
   the brand's own material, as rules/tokens.md names that material, is such a reason. If neither,
   the element goes on the repair list `inspect` returns (SKILL.md). Numbered sets have their own
-  check below; a label set apart by a second family is the family-switch count above; artwork
-  answers to rules/assets.md; an element on an empty state is counted in rules/states.md.
+  check below; a label set apart by a second family is the family-switch count above; a status label
+  that never changes is the status-label count above; artwork answers to rules/assets.md; an element
+  on an empty state is counted in rules/states.md.
 - Each numbered set. State the ordering principle in one phrase. If it cannot be stated, the
   numbered set goes on the repair list.
 - Palette and material. For each of the two, name what settled it and where that is written down.

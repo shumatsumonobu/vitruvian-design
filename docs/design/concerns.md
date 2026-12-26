@@ -98,6 +98,10 @@ guide by name, or this skill's own runs; why it was taken is in `DECISIONS.md`.
 | A table keeps its heads on one line, and its naming and acting columns in view at the narrowest size | `rules/layout.md`, A table keeps its heads and its ends | The two table counts | hallmark |
 | A side navigation only past seven destinations | `rules/navigation.md`, Sections are siblings, not steps | Side navigations holding seven or fewer | hallmark |
 | A chart answers a question faster than its table: one value axis, bars from zero, no pie for a share, at most seven series, text in the text colors | `rules/charts.md` | The chart counts and the check Each chart's question | hallmark |
+| What can be done in place does not cover the screen | `rules/navigation.md`, Choosing the container | Modals, sheets, and full screens holding only what could be done in place | pixelslop, Human Interface Guidelines |
+| One modal or sheet is open at a time; a confirmation or a mechanism the system provides may open above it | `rules/navigation.md`, Choosing the container | Modals and sheets opened above another that is still open, confirmations above a confirmation among them | Human Interface Guidelines |
+| How the product was made, and how it works inside, stays out of what the reader is told unless they decide or act by it | `rules/copy.md`, The product's making stays out of its words | Strings that tell how the product was made or how it works inside | a published list of generated-interface defects |
+| A status label that can only read one way arrives unasked | `rules/anti-slop.md`, What the model reaches for | Status labels that can only ever read one way where they stand | a published list of generated-interface defects |
 
 ## Read and left out
 

@@ -100,6 +100,10 @@ and these are not the accessibility figures above.
       Android developers, Accessibility: "Use large, simple controls"
   16 CSS pixels, field text under which iOS Safari zooms       rules/forms.md
       the browser's behavior as observed; no Apple document stating it was found
+  one modal or sheet open at a time                 rules/navigation.md
+      Human Interface Guidelines, Modality: "Let people dismiss a modal view
+      before presenting another one"; an alert may appear above a modal view,
+      never more than one alert at the same time
 
 This skill's defaults. Stated by no guideline document. A project may state
 its own value instead, and where it does, the project's value applies

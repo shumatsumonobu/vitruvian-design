@@ -47,6 +47,14 @@ build or test next. Each line is a present fact; the runs behind the measured on
 - **The helper's saving, apart from the runner's.** The two arrived together; what each saves
   alone has not been measured.
 
+## Shown on one test screen, one run each
+
+- **The four counts on text about the product's own making, a status label that never changes, a
+  layer over what could be done in place, and one modal or sheet above another.** One `inspect`
+  found all four. One `fix` repaired the two about layers and the status label; it listed the text
+  about the product's making and left it, past the five repairs its closing pass takes, so no run
+  has repaired that one.
+
 ## Known to fail
 
 - **The language of a progress line.** In a long run a few lines that say what the session will do

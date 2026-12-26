@@ -19,8 +19,17 @@ it.
 
 ## Choosing the container
 
-Two questions settle almost every case. Is what sits underneath still needed while this is open?
-Does this run in more than one step?
+One question comes before the container: does this need to cover the screen at all? What can be
+done where the reader already is — renaming a row, changing one setting, reading a few more lines
+about an item — is done there, in the row or in room that opens beside it. Covering the screen takes
+the reader out of what they were doing and costs them an action to get back, so it is spent where
+it buys something: steps that need the reader's whole attention, a short task the place it starts
+from has no room for, content that wants the whole display, a choice that has to be settled before
+anything else goes on, a mechanism the system provides. That the content was easier to build as a
+layer is not one of them.
+
+Where it cannot be done in place, two questions settle almost every case. Is what sits underneath
+still needed while this is open? Does this run in more than one step?
 
 | The situation | The container | What it owns |
 |---|---|---|
@@ -50,6 +59,13 @@ Whatever covers the screen — a modal, a sheet, a full screen — closes on bac
 that counts as back, and leaves the reader where they were beneath it; a modal holding unsaved
 work asks first, as Blocking back allows. Back that leaves the product, or the screen beneath,
 while it is open is the defect, whether or not the container has an address of its own.
+
+One modal or sheet is open at a time. Where work in one leads to another, the first closes before
+the second opens, or the second becomes a step inside the first — which makes a sheet a modal, as
+above. Two stacked leave the reader working out which one a press of back closes and what is still
+waiting underneath. Two things may open above a modal or a sheet: one confirmation, such as the
+question before unsaved work is discarded, and a mechanism the system provides. A full screen is the screen
+while it is open, so a modal or a sheet above it is the first, not the second.
 
 ## One-way doors
 
@@ -133,6 +149,12 @@ counts were not taken; an untaken count is not a pass.
   has to stay possible, which destination this is: 0.
 - Steps that stack history where back re-enters a state the product has already left: 0.
 - Sheets carrying more than one step: 0.
+- Modals, sheets, and full screens holding only what could be done in place — one setting, a rename,
+  a few more lines about an item: 0. One that holds steps, a task the place has no room for, content
+  that wants the whole display, a choice to settle before anything else, or a mechanism the system
+  provides is not counted.
+- Modals and sheets opened above another that is still open, counting neither one confirmation nor a
+  mechanism the system provides, and confirmations opened above a confirmation: 0.
 - Tasks of the same shape presented in different containers: 0.
 - One-way doors where back lands anywhere other than out of the flow, or the screen that started
   it with the work completed: 0.

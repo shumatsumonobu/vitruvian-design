@@ -54,6 +54,9 @@ build or test next. Each line is a present fact; the runs behind the measured on
   found all four. One `fix` repaired the two about layers and the status label; it listed the text
   about the product's making and left it, past the five repairs its closing pass takes, so no run
   has repaired that one.
+- **The three counts on a sorting word that names nothing, on a group that does not say what chose
+  its items, and on lines under labels that the labels could hold.** One `inspect` listed every case
+  of the three and left out the allowed ones; no `fix` has repaired any of them.
 
 ## Known to fail
 

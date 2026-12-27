@@ -730,6 +730,21 @@ text are counted in anti-slop.md, including the exception. Run that count in the
   processing step, an instruction from the brief, a stored value's name — where the reader neither
   decides nor acts by it, a credit a license requires and a string naming the job a missing fact or
   claim would fill excepted: 0.
+- Strings that name a thing only by a sorting word — period, type, category, level, other — where
+  neither the string, the line under it, the items it heads, nor the value beside it names what the
+  word stands for, counting none of these: the label of a field, a filter, or a column; "other" as
+  the last answer to a question; a word that is part of a name; a word the platform supplies: 0
+  (What a sorting word stands for is named, above).
+- Groups showing part of a larger collection the product chose from, where neither the label — the
+  screen's title, where the group has none — nor the line under it says what or who chose the items
+  or when they come up, a group whose rest the reader reaches in place, by scrolling, paging, or
+  opening it, and one the reader put together, searched for, or filtered excepted: 0 (A group says
+  what chose its items, above). Read what fills each group in the code, or in the brief where only
+  sample data stands behind it; code that takes the first few of a list in no stated order says
+  nothing. A group where neither says is left off the repair list and named in the run's last
+  message, as missing from the brief; such groups on the list, or missing from the message: 0.
+- Screens where two or more section labels each have a line under them that could be cut, or moved
+  into its label, with the reader losing nothing: 0 (A group says what chose its items, above).
 - Praise adjectives in descriptive copy: 0.
 - Words — many, thousands, countless — standing in for a figure the brief or the product's data
   supplies: 0.

@@ -8,8 +8,9 @@ skill for the writing itself. **This file does not restate it.**
 
 What it adds is the part that cannot be done by writing well one string at a time: an inventory
 that catches the same intent wearing three labels, the constraints translation puts on a layout,
-what a control's label may not do, where a line may break, what a claim has to name, and what about
-the product's own making a reader is not told.
+what a control's label may not do, where a line may break, what a claim has to name, what a label
+and a group of items have to tell the reader, and what about the product's own making a reader is
+not told.
 
 ## One label per intent
 
@@ -64,6 +65,46 @@ nothing the first did not — a caption restating the heading, a lead repeating 
 claim in a second language — is counted below. A second language shipped as texture rather than
 as translation is a choice: the recorded exceptions entry names it and where it goes, as
 rules/anti-slop.md asks of every exception.
+
+## What a sorting word stands for is named
+
+A sorting word is a word for the way things were divided — period, type, category, level, other. It
+says that they were divided, and not which of them these are. Whoever divided them knows; the reader
+knows the word and cannot tell what it stands for here. "Other types" over a row of trails, "Picks
+for this period" with the period named nowhere, a line saying the picks change with the period, a
+menu row reading "Other" are four. The string names the things themselves — "Coast and forest
+trails" — or, where they are too many for a line, what they share, in the reader's words: "Trails
+without a climb". The words here are the English ones; the rule holds in every language the product
+ships.
+
+The name may stand beside the word instead of in the same string: in the line under it, in the items
+it heads, in the value next to it. Four uses are plain as they are. The label of a field, a filter,
+or a column — "Category" on a field that asks for one — names the division itself, which is what the
+reader is choosing by or reading down. "Other" offered as the last answer to a question means none
+of the answers above it. A word that is part of a name — a plan's, a model's — divides nothing. A
+word the platform itself puts on its own control stays as the platform has it.
+
+## A group says what chose its items
+
+Where the product shows part of a larger collection — four trails out of thirty, a row of cards
+picked for the reader — the label over the group says what or who chose those items, or when they
+come up: "Trails open this week", "Short walks near you", "Our guides' picks". "Trails" over four of
+the thirty, or "For you" over the cards, leaves the reader unable to tell why these are here and the
+rest are not. "New", "Saved", and "Order history" already say it. A group showing everything of its
+kind, at once or as the reader scrolls, turns pages, or opens the rest in place, needs only its
+name, and so does one the reader put together, searched for, or filtered. A group with no label of
+its own is read with the screen's title.
+
+The repair is a rewritten label first, and a line under it only where the label cannot hold the
+answer; that line says only what the label does not (Said once, above). One such line is a choice;
+a line under label after label is a form filled in, a default rules/anti-slop.md lists, and
+the repair moves what each says into its label. A line the reader needs and a label cannot hold —
+what a setting changes, beside each setting — stays, however many there are. What chose the items is
+said as the reader would say it — near you, open this week — not as the code computes it (The
+product's making stays out of its words, below). It is read from the brief or the code; code that
+only takes the first few of a list in no stated order says nothing. Where neither says, no reason is
+made up: the label stays, the group is no repair, and the run's last message lists what chose them
+as missing from the brief.
 
 ## The product's making stays out of its words
 
@@ -143,6 +184,21 @@ text are counted in anti-slop.md, including the exception. Run that count in the
   processing step, an instruction from the brief, a stored value's name — where the reader neither
   decides nor acts by it, a credit a license requires and a string naming the job a missing fact or
   claim would fill excepted: 0.
+- Strings that name a thing only by a sorting word — period, type, category, level, other — where
+  neither the string, the line under it, the items it heads, nor the value beside it names what the
+  word stands for, counting none of these: the label of a field, a filter, or a column; "other" as
+  the last answer to a question; a word that is part of a name; a word the platform supplies: 0
+  (What a sorting word stands for is named, above).
+- Groups showing part of a larger collection the product chose from, where neither the label — the
+  screen's title, where the group has none — nor the line under it says what or who chose the items
+  or when they come up, a group whose rest the reader reaches in place, by scrolling, paging, or
+  opening it, and one the reader put together, searched for, or filtered excepted: 0 (A group says
+  what chose its items, above). Read what fills each group in the code, or in the brief where only
+  sample data stands behind it; code that takes the first few of a list in no stated order says
+  nothing. A group where neither says is left off the repair list and named in the run's last
+  message, as missing from the brief; such groups on the list, or missing from the message: 0.
+- Screens where two or more section labels each have a line under them that could be cut, or moved
+  into its label, with the reader losing nothing: 0 (A group says what chose its items, above).
 - Praise adjectives in descriptive copy: 0.
 - Words — many, thousands, countless — standing in for a figure the brief or the product's data
   supplies: 0.

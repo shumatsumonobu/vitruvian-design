@@ -3,6 +3,19 @@
 What a fresh copy of `skills/` gets you, newest first. Install is the same at every entry:
 copy the five directories in, replacing the ones you have.
 
+## 2026-12-27
+
+Two ways a screen's words leave your reader guessing are now looked for. A label or a line that says
+only that things were divided — "Other types", "Picks for this period" — is counted where nothing
+beside it names which types or which period. A row or a list showing some of a larger collection is
+counted where its label does not say what chose those items or when they come up; "New" and "Saved"
+already do. The repair rewrites the label before it adds a line under it: a screen where two or more
+section labels each carry a line that could be cut, or moved into the label, is counted too. A
+group whose choice neither your brief nor your code explains is put to you as a question instead. On
+one test screen, one `inspect` found every case of the three; no `fix` has repaired one yet.
+
+On a product already inspected, the next `inspect` may list repairs it did not list before.
+
 ## 2026-12-26
 
 Four defects common in generated interfaces are now looked for. Text that tells your reader how

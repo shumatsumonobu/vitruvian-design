@@ -27,6 +27,7 @@ first uses it; every other file uses the same word.
 | a press answer | What a control shows within 100 to 150 ms of a press | `rules/motion.md`, What drives it |
 | a claim | A string saying what this product is, does, has, or gives | `rules/copy.md`, A claim names this product |
 | a title | A string naming a place — Settings, Recent | `rules/copy.md`, the string inventory |
+| a sorting word | A word for the way things were divided — period, type, category, level, other; alone, it does not say which of them these are | `rules/copy.md`, What a sorting word stands for is named |
 | a status label | Words, with or without a badge or a dot, saying what condition something is in | `rules/anti-slop.md`, The count |
 | a transient message | A message that arrives and leaves on its own | `rules/motion.md` |
 | the dimmed surface | What lies behind a modal or a sheet | `rules/navigation.md` |

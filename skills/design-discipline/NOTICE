@@ -155,6 +155,7 @@ everywhere.
       from Anthropic's prompting cookbook for frontend aesthetics: "Size jumps of 3x+, not 1.5x"
   three directions written before one is taken      rules/tokens.md
   two defaults on one screen, the screen got without trying       rules/anti-slop.md
+  two labels on one screen, each with a line it could hold itself  rules/copy.md
       the two above from hallmark's guidance for a page designed from nothing
   15 seconds, a photograph search                   images/README.md
   15 seconds, a photograph's file information       images/README.md

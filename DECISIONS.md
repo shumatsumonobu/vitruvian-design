@@ -6,6 +6,41 @@ instead of rediscovering it. New decisions go under a new dated heading; the rul
 live in the files named, not here. `DESIGN.md`, named in sections dated before 2026-11-16, is
 `docs/design/` from then on.
 
+## 2026-12-27 — Labels that say things were divided, and not which
+
+A person reviewing one product's wireframe could not tell what two section labels and a line at the
+top of the screen meant: each used a word for how the items had been divided, and none said which
+division it was. The project proposed two counts and suggested a third. The first two were gaps: the
+vocabulary count reads words the reader does not know, and here every word was known. Both read the
+string inventory, so neither asks a run for a pass of its own; the second also reads what fills each
+group.
+
+**What a sorting word stands for is named.** The proposal read labels and headings. The count reads
+every string, because one of the three that failed was a sentence. "Other" as the last answer to a
+question is let through: the answers above it say what it is not. So is the label of a field, a
+filter, or a column, which names the division itself. Lives in `rules/copy.md`.
+
+**A group says what chose its items.** The proposal counted "this month's" beside "next month's"
+where no line said the difference. That was not taken: each label says when its items come up. A
+group whose selection neither the brief nor the code states is listed as missing instead, or a run
+would make up a reason to bring the count to 0. Lives in `rules/copy.md`.
+
+**The label before a line under it.** Adding a sentence under every label would satisfy the second
+count and produce a default look. The proposal suggested counting three or more such groups on a
+screen. Counting the lines alone would catch a settings screen that needs each of them, so the count
+reads whether a line could be cut or moved into its label, and starts at two, since one is a choice
+and the second makes it a form. The habit also joins the reach-for list, whose own count reads the
+first view only, and only beside another default. Lives in `rules/copy.md` and
+`rules/anti-slop.md`.
+
+**What two runs showed.** Two `inspect` runs at medium effort, on one screen with each case planted
+and an allowed case beside it. Both listed the five strings and groups planted, and none of the five
+allowed ones under these counts; the sentence about the division was listed under another count each
+time. The first run put a group whose selection nothing states on the repair list as well as in its
+last message, where `fix` would have made up a reason, so the count now keeps such a group off the
+list. The second run named it in the last message alone, and, with the third count in place, listed
+the two lines their labels could hold and left the two they could not. No `fix` was run.
+
 ## 2026-12-26 — Four defects of generated interfaces the counts did not reach
 
 A project that uses this skill compared it with two published catalogs of generated-interface

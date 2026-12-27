@@ -37,6 +37,7 @@ for one element at a time rather than chosen for a page.
   face though nothing happens when it is pressed.
 - A status label that never changes — "Active", "Verified", "Live" on a badge, beside a dot, or as
   plain text — where the product has no other status it could show there.
+- A line of explanation under every section label, whether or not the label needed one.
 - A type scale climbing in small even steps, so that nothing on the screen is much larger than
   anything else.
 - A phone's single column set in the middle of a wide display, the width around it left empty.

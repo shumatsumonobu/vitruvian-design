@@ -102,6 +102,8 @@ guide by name, or this skill's own runs; why it was taken is in `DECISIONS.md`.
 | One modal or sheet is open at a time; a confirmation or a mechanism the system provides may open above it | `rules/navigation.md`, Choosing the container | Modals and sheets opened above another that is still open, confirmations above a confirmation among them | Human Interface Guidelines |
 | How the product was made, and how it works inside, stays out of what the reader is told unless they decide or act by it | `rules/copy.md`, The product's making stays out of its words | Strings that tell how the product was made or how it works inside | a published list of generated-interface defects |
 | A status label that can only read one way arrives unasked | `rules/anti-slop.md`, What the model reaches for | Status labels that can only ever read one way where they stand | a published list of generated-interface defects |
+| A word for how things were divided names, there or beside it, what it stands for | `rules/copy.md`, What a sorting word stands for is named | Strings that name a thing only by a sorting word | a person's review of one product's wireframe |
+| A group showing part of a larger collection says what chose its items, in the label before a line under it | `rules/copy.md`, A group says what chose its items; `rules/anti-slop.md`, What the model reaches for | Groups showing part of a larger collection; Screens where two or more section labels each have a line under them that could be cut or moved | a person's review of one product's wireframe |
 
 ## Read and left out
 
